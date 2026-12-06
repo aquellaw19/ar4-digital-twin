@@ -1,0 +1,6 @@
+quantity,value,unit,file,commit,line,key,method
+pinion_radius,10.52,mm,AR4 Servo Gripper CAD/AR4_SG1_gear.STEP,,,,largest distance of the gear's geometry from its axis (outer radius)
+servo_torque,25,kg cm,AR4 Servo Gripper CAD/Servo 25Kg.SLDPRT,,,,the servo's rating in its part name
+servo_closed_angle,0,deg,annin_ar4_driver/config/gripper_driver.yaml,4b88db1c924515f7ce343105d46a637ecf2d7659,5,closed_servo_angle,
+servo_open_angle,35,deg,annin_ar4_driver/config/gripper_driver.yaml,4b88db1c924515f7ce343105d46a637ecf2d7659,6,open_servo_angle,
+servo_refresh,20000,us,src/Servo.h,440b319ec11ea2664df8ce201c271c935de28a2d,93,REFRESH_INTERVAL,

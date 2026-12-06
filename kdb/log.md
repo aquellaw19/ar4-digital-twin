@@ -11,3 +11,4 @@
 - ingest j5-motor.pdf: wrote motors/j5.md
 - ingest j6-motor.pdf: wrote gearboxes/j6.md, motors/j6.md
 - ingest aluminum-6061.pdf: wrote materials/aluminum.md
+- ingest petg.pdf: wrote materials/petg.md

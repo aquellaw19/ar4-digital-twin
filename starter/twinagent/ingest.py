@@ -137,6 +137,8 @@ def place(document: Path, item: Stated) -> tuple[str, str, str] | None:
         return "gearboxes", joint.group(1), "ratio"
     if stem.startswith("aluminum") and item.name == "density":
         return "materials", "aluminum", "density"
+    if stem.startswith("petg") and item.name == "density":
+        return "materials", "petg", "density"
     from_file = re.match(r"j(\d)-motor", stem)  # a datasheet: its joint comes from the file name, not the model
     if from_file and item.name in DATASHEET_NAMES:
         folder, name = DATASHEET_NAMES[item.name]
@@ -183,7 +185,7 @@ def write_pages(root: Path, document: Path, found: Found) -> None:
         if rel not in pages:
             fm = read_frontmatter(root / rel)
             fm.setdefault("type", PAGE_TYPES[folder])
-            fm["title"] = {"joints": f"J{joint}", "gearboxes": f"J{joint} gearbox", "motors": f"J{joint} motor", "materials": "Aluminum"}[folder]
+            fm["title"] = {"joints": f"J{joint}", "gearboxes": f"J{joint} gearbox", "motors": f"J{joint} motor", "materials": {"aluminum": "Aluminum", "petg": "PETG"}.get(joint, joint)}[folder]
             if folder == "joints":
                 fm.setdefault("parent", f"/links/link-{int(joint) - 1}.md")
                 fm.setdefault("child", f"/links/link-{joint}.md")
@@ -231,16 +233,33 @@ def write_pages(root: Path, document: Path, found: Found) -> None:
         validate(root, pages=written).print(False)
         ground(root, pages=written).print(False)
 
-def write_links(root: Path, count: int = 7) -> None:
-    """Link pages link-0 (the base) to link-6, each made of aluminum. A Joint's parent and child point here."""
+def write_links(root: Path) -> None:
+    """The Link pages: base (DH frame 0) and link-1 to link-6, each made of aluminum.
+
+    Each link is modelled as a cube centered on its DH frame. Its edge is a formula over the kDB, a fifth of the
+    upper arm's length (J2's DH a), so the size changes with the arm and has no number typed in by hand.
+    Joint J1's parent is the base; joint n's parent is link n-1 and its child is link n.
+    """
     now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
-    for n in range(count):
-        fm = {"type": "Link", "title": f"Link {n}", "material": "/materials/aluminum.md",
+    upper_arm = read_frontmatter(root / "joints" / "j2.md")["quantities"]["dh_a"]
+    for stem in ["base"] + [f"link-{n}" for n in range(1, 7)]:
+        title = "Base" if stem == "base" else f"Link {stem.split('-')[1]}"
+        size = {"value": 0.2 * upper_arm["value"], "unit": upper_arm["unit"], "formula": "0.2 * /joints/j2.md#dh_a"}
+        fm = {"type": "Link", "title": title, "material": "/materials/aluminum.md", "quantities": {"size": size},
               "generated": {"by": "twin links", "at": now}}
-        path = root / "links" / f"link-{n}.md"
+        path = root / "links" / f"{stem}.md"
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text("---\n" + yaml.safe_dump(fm, sort_keys=False) + "---\n\n# " + fm["title"] + "\n",
-                        encoding="utf-8")
+        path.write_text("---\n" + yaml.safe_dump(fm, sort_keys=False) + "---\n\n# " + title + "\n\n"
+                        + f"- size: {size['value']} {size['unit']} = {size['formula']}\n", encoding="utf-8")
+    old = root / "links" / "link-0.md"
+    if old.exists():
+        old.unlink()
+    # J1 turns the base, so its parent is the base page.
+    j1 = root / "joints" / "j1.md"
+    j1.write_text(j1.read_text(encoding="utf-8").replace("/links/link-0.md", "/links/base.md"), encoding="utf-8")
+    listed = sorted(p.relative_to(root).as_posix() for p in root.glob("*/*.md")
+                    if p.parent.name not in ("documents", "annotated", "found"))
+    (root / "index.md").write_text("# AR4 kDB\n\n" + "".join(f"- [{r}]({r})\n" for r in listed), encoding="utf-8")
 
 def write_limits(root: Path, csv_name: str = "driver-values.csv") -> None:
     """Each Joint's velocity_limit, cited from the firmware CSV, and its effort_limit, as a formula.
@@ -282,3 +301,41 @@ def write_limits(root: Path, csv_name: str = "driver-values.csv") -> None:
         body = f"# {fm['title']}\n\n" + "\n".join(lines) + "\n\n" + "\n".join(notes) + "\n"
         path.write_text("---\n" + yaml.safe_dump(fm, sort_keys=False, allow_unicode=True) + "---\n\n" + body,
                         encoding="utf-8")
+
+
+def write_gripper(root: Path, csv_name: str = "gripper-values.csv") -> None:
+    """The Gripper page: the values measured from Annin's gripper CAD and read from the gripper driver, cited from
+    the CSV that records where each came from, and the three jaw quantities as formulas over them.
+
+    jaw_stroke: each jaw rides a rack on the servo's pinion, so it travels the pinion's radius times the servo's turn.
+    jaw_force: the servo's torque over the pinion's radius, shared by the two racks.
+    jaw_speed: a full stroke within one refresh of the Arduino Servo library, the fastest the command can change.
+    """
+    now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
+    page = "/grippers/servo.md"
+    rows = list(csv.DictReader((root / "documents" / csv_name).open(encoding="utf-8")))
+    quantities, sources = {}, []
+    for n, row in enumerate(rows, start=2):  # row 1 is the header
+        sid = f"gripper-values-b{n}-{row['quantity'].replace('_', '-')}"
+        sources.append({"id": sid, "resource": f"/documents/{csv_name}", "cell": f"B{n}", "value": row["value"]})
+        quantities[row["quantity"]] = {"value": float(row["value"]), "unit": row["unit"], "source": sid}
+    v = {k: q["value"] for k, q in quantities.items()}
+    stroke = v["pinion_radius"] * (v["servo_open_angle"] - v["servo_closed_angle"]) * 3.141592653589793 / 180
+    quantities["jaw_stroke"] = {"value": stroke, "unit": "mm", "formula":
+        f"{page}#pinion_radius * ({page}#servo_open_angle - {page}#servo_closed_angle) * 3.141592653589793 / 180"}
+    quantities["jaw_force"] = {"value": v["servo_torque"] * 9.80665 * 10 / (2 * v["pinion_radius"]), "unit": "N",
+                               "formula": f"{page}#servo_torque * 9.80665 * 10 / (2 * {page}#pinion_radius)"}
+    quantities["jaw_speed"] = {"value": stroke / (v["servo_refresh"] / 1000000), "unit": "mm/s",
+                               "formula": f"{page}#jaw_stroke / ({page}#servo_refresh / 1000000)"}
+    fm = {"type": "Gripper", "title": "Servo gripper", "material": "/materials/petg.md", "quantities": quantities,
+          "sources": sources, "generated": {"by": "twin gripper", "at": now}}
+    lines = [f"- {k}: {q['value']} {q['unit']}" + (f"[^{q['source']}]" if "source" in q else f" = {q['formula']}")
+             for k, q in quantities.items()]
+    notes = [f"[^{s['id']}]: {s['resource']}, !{s['cell']}" for s in sources]
+    path = root / "grippers" / "servo.md"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("---\n" + yaml.safe_dump(fm, sort_keys=False) + "---\n\n# Servo gripper\n\n" + "\n".join(lines)
+                    + "\n\n" + "\n".join(notes) + "\n", encoding="utf-8")
+    listed = sorted(p.relative_to(root).as_posix() for p in root.glob("*/*.md")
+                    if p.parent.name not in ("documents", "annotated", "found"))
+    (root / "index.md").write_text("# AR4 kDB\n\n" + "".join(f"- [{r}]({r})\n" for r in listed), encoding="utf-8")
