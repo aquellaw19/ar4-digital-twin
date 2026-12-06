@@ -1,0 +1,365 @@
+{
+ "from_text": [],
+ "from_cells": [
+  {
+   "entity": "J1",
+   "page_type": "Joint",
+   "name": "lower_limit",
+   "number": -170.0,
+   "unit": "deg",
+   "value": "J1  *  ( -170 / 170 )",
+   "cell": "A4",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J1",
+   "page_type": "Joint",
+   "name": "upper_limit",
+   "number": 170.0,
+   "unit": "deg",
+   "value": "J1  *  ( -170 / 170 )",
+   "cell": "A4",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J2",
+   "page_type": "Joint",
+   "name": "lower_limit",
+   "number": -42.0,
+   "unit": "deg",
+   "value": "J2 * ( -42  /  90 )",
+   "cell": "A5",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J2",
+   "page_type": "Joint",
+   "name": "upper_limit",
+   "number": 90.0,
+   "unit": "deg",
+   "value": "J2 * ( -42  /  90 )",
+   "cell": "A5",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J3",
+   "page_type": "Joint",
+   "name": "lower_limit",
+   "number": -89.0,
+   "unit": "deg",
+   "value": "J3 * ( -89  / 52 )",
+   "cell": "A6",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J3",
+   "page_type": "Joint",
+   "name": "upper_limit",
+   "number": 52.0,
+   "unit": "deg",
+   "value": "J3 * ( -89  / 52 )",
+   "cell": "A6",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J4",
+   "page_type": "Joint",
+   "name": "lower_limit",
+   "number": -165.0,
+   "unit": "deg",
+   "value": "J4 * ( -165  / 165 )",
+   "cell": "A7",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J4",
+   "page_type": "Joint",
+   "name": "upper_limit",
+   "number": 165.0,
+   "unit": "deg",
+   "value": "J4 * ( -165  / 165 )",
+   "cell": "A7",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J5",
+   "page_type": "Joint",
+   "name": "lower_limit",
+   "number": -105.0,
+   "unit": "deg",
+   "value": "J5 * ( -105  / 105 )",
+   "cell": "A8",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J5",
+   "page_type": "Joint",
+   "name": "upper_limit",
+   "number": 105.0,
+   "unit": "deg",
+   "value": "J5 * ( -105  / 105 )",
+   "cell": "A8",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J6",
+   "page_type": "Joint",
+   "name": "lower_limit",
+   "number": -155.0,
+   "unit": "deg",
+   "value": "J6 * ( -155  / 155 )",
+   "cell": "A9",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J6",
+   "page_type": "Joint",
+   "name": "upper_limit",
+   "number": 155.0,
+   "unit": "deg",
+   "value": "J6 * ( -155  / 155 )",
+   "cell": "A9",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J1",
+   "page_type": "Joint",
+   "name": "theta_offset",
+   "number": 0.0,
+   "unit": "rad",
+   "value": "0",
+   "cell": "B13",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J1",
+   "page_type": "Link",
+   "name": "alpha",
+   "number": -1.5707963267948966,
+   "unit": "rad",
+   "value": "-1.5707963267948966",
+   "cell": "C13",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J1",
+   "page_type": "Link",
+   "name": "d",
+   "number": 169.77,
+   "unit": "mm",
+   "value": "169.77",
+   "cell": "D13",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J1",
+   "page_type": "Link",
+   "name": "a",
+   "number": 64.2,
+   "unit": "mm",
+   "value": "64.2",
+   "cell": "E13",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J2",
+   "page_type": "Joint",
+   "name": "theta_offset",
+   "number": -1.5707963267948966,
+   "unit": "rad",
+   "value": "-1.5707963267948966",
+   "cell": "B14",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J2",
+   "page_type": "Link",
+   "name": "alpha",
+   "number": 0.0,
+   "unit": "rad",
+   "value": "0",
+   "cell": "C14",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J2",
+   "page_type": "Link",
+   "name": "d",
+   "number": 0.0,
+   "unit": "mm",
+   "value": "0",
+   "cell": "D14",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J2",
+   "page_type": "Link",
+   "name": "a",
+   "number": 305.0,
+   "unit": "mm",
+   "value": "305",
+   "cell": "E14",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J3",
+   "page_type": "Joint",
+   "name": "theta_offset",
+   "number": 3.141592653589793,
+   "unit": "rad",
+   "value": "3.141592653589793",
+   "cell": "B15",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J3",
+   "page_type": "Link",
+   "name": "alpha",
+   "number": 1.5707963267948966,
+   "unit": "rad",
+   "value": "1.5707963267948966",
+   "cell": "C15",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J3",
+   "page_type": "Link",
+   "name": "d",
+   "number": 0.0,
+   "unit": "mm",
+   "value": "0",
+   "cell": "D15",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J3",
+   "page_type": "Link",
+   "name": "a",
+   "number": 0.0,
+   "unit": "mm",
+   "value": "0",
+   "cell": "E15",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J4",
+   "page_type": "Joint",
+   "name": "theta_offset",
+   "number": 0.0,
+   "unit": "rad",
+   "value": "0",
+   "cell": "B16",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J4",
+   "page_type": "Link",
+   "name": "alpha",
+   "number": -1.5707963267948966,
+   "unit": "rad",
+   "value": "-1.5707963267948966",
+   "cell": "C16",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J4",
+   "page_type": "Link",
+   "name": "d",
+   "number": 222.63,
+   "unit": "mm",
+   "value": "222.63",
+   "cell": "D16",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J4",
+   "page_type": "Link",
+   "name": "a",
+   "number": 0.0,
+   "unit": "mm",
+   "value": "0",
+   "cell": "E16",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J5",
+   "page_type": "Joint",
+   "name": "theta_offset",
+   "number": 1.5707963267948966,
+   "unit": "rad",
+   "value": "1.5707963267948966",
+   "cell": "B17",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J5",
+   "page_type": "Link",
+   "name": "alpha",
+   "number": 1.5707963267948966,
+   "unit": "rad",
+   "value": "1.5707963267948966",
+   "cell": "C17",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J5",
+   "page_type": "Link",
+   "name": "d",
+   "number": 0.0,
+   "unit": "mm",
+   "value": "0",
+   "cell": "D17",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J5",
+   "page_type": "Link",
+   "name": "a",
+   "number": 0.0,
+   "unit": "mm",
+   "value": "0",
+   "cell": "E17",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J6",
+   "page_type": "Joint",
+   "name": "theta_offset",
+   "number": 0.0,
+   "unit": "rad",
+   "value": "0",
+   "cell": "B18",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J6",
+   "page_type": "Link",
+   "name": "alpha",
+   "number": 0.0,
+   "unit": "rad",
+   "value": "0",
+   "cell": "C18",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J6",
+   "page_type": "Link",
+   "name": "d",
+   "number": 41.0,
+   "unit": "mm",
+   "value": "41",
+   "cell": "D18",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J6",
+   "page_type": "Link",
+   "name": "a",
+   "number": 0.0,
+   "unit": "mm",
+   "value": "0",
+   "cell": "E18",
+   "sheet": "Sheet1"
+  }
+ ]
+}

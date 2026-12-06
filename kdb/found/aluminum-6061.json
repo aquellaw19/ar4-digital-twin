@@ -1,0 +1,14 @@
+{
+ "from_text": [
+  {
+   "entity": "Alclad Aluminum 6061-T6, T651",
+   "page_type": "Material",
+   "name": "density",
+   "number": 2.7,
+   "unit": "g/cm^3",
+   "quote": "2.70",
+   "page": 1
+  }
+ ],
+ "from_cells": []
+}

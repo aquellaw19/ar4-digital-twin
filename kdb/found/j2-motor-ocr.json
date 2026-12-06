@@ -1,0 +1,50 @@
+{
+ "from_text": [
+  {
+   "entity": "3HS22-2804D-YGS50-",
+   "page_type": "Motor",
+   "name": "amps_per_phase",
+   "number": 2.8,
+   "unit": "A",
+   "quote": "2.80",
+   "page": 1
+  },
+  {
+   "entity": "3HS22-2804D-YGS50-",
+   "page_type": "Motor",
+   "name": "holding_torque",
+   "number": 4.02,
+   "unit": "N m",
+   "quote": "4.02[9.03]",
+   "page": 1
+  },
+  {
+   "entity": "3HS22-2804D-YGS50-",
+   "page_type": "Motor",
+   "name": "gear_ratio",
+   "number": 50.0,
+   "unit": "1",
+   "quote": "50",
+   "page": 1
+  },
+  {
+   "entity": "3HS22-2804D-YGS50-",
+   "page_type": "Motor",
+   "name": "gear_efficiency",
+   "number": 94.0,
+   "unit": "1",
+   "quote": "94.00%",
+   "page": 1
+  },
+  {
+   "entity": "3HS22-2804D-YGS50-",
+   "page_type": "Motor",
+   "name": "max_permissible_torque",
+   "number": 25.0,
+   "unit": "N m",
+   "quote": "25.00",
+   "page": 1
+  }
+ ],
+ "from_cells": []
+}

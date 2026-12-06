@@ -1,0 +1,167 @@
+{
+ "from_text": [
+  {
+   "entity": "17HS15-1684D-EG10-AR4",
+   "page_type": "Motor",
+   "name": "current_per_phase",
+   "number": 1.68,
+   "unit": "A",
+   "quote": "1.68",
+   "page": 1
+  },
+  {
+   "entity": "17HS15-1684D-EG10-AR4",
+   "page_type": "Motor",
+   "name": "holding_torque_without_gearbox",
+   "number": 0.39,
+   "unit": "N m",
+   "quote": "0.39[3.45]",
+   "page": 1
+  },
+  {
+   "entity": "17HS15-1684D-EG10-AR4",
+   "page_type": "Motor",
+   "name": "step_angle_without_gearbox",
+   "number": 1.8,
+   "unit": "deg",
+   "quote": "1.80",
+   "page": 1
+  },
+  {
+   "entity": "EG10",
+   "page_type": "Gearbox",
+   "name": "gear_ratio",
+   "number": 10.0,
+   "unit": "1",
+   "quote": "10",
+   "page": 1
+  },
+  {
+   "entity": "EG10",
+   "page_type": "Gearbox",
+   "name": "efficiency",
+   "number": 96.0,
+   "unit": "1",
+   "quote": "96.00%",
+   "page": 1
+  },
+  {
+   "entity": "EG10",
+   "page_type": "Gearbox",
+   "name": "max_permissible_torque",
+   "number": 5.0,
+   "unit": "N m",
+   "quote": "5",
+   "page": 1
+  },
+  {
+   "entity": "EG10",
+   "page_type": "Gearbox",
+   "name": "moment_permissible_torque",
+   "number": 10.0,
+   "unit": "N m",
+   "quote": "10",
+   "page": 1
+  },
+  {
+   "entity": "17HS15-1684D-EG10-AR4",
+   "page_type": "Motor",
+   "name": "encoder_ppr",
+   "number": 1000.0,
+   "unit": "1",
+   "quote": "ENCODER CONNECTION:1000PPR(4000CPR)",
+   "page": 1
+  },
+  {
+   "entity": "17HS15-1684D-EG10-AR4",
+   "page_type": "Motor",
+   "name": "encoder_cpr",
+   "number": 4000.0,
+   "unit": "1",
+   "quote": "ENCODER CONNECTION:1000PPR(4000CPR)",
+   "page": 1
+  },
+  {
+   "entity": "17HS15-1684D-EG10-AR4",
+   "page_type": "Motor",
+   "name": "encoder_supply_voltage",
+   "number": 5.0,
+   "unit": "V",
+   "quote": "+5V",
+   "page": 1
+  },
+  {
+   "entity": "17HS15-1684D-EG10-AR4",
+   "page_type": "Motor",
+   "name": "output_shaft_length",
+   "number": 21.5,
+   "unit": "mm",
+   "quote": "21.5±0.5",
+   "page": 1
+  },
+  {
+   "entity": "17HS15-1684D-EG10-AR4",
+   "page_type": "Motor",
+   "name": "body_length",
+   "number": 56.0,
+   "unit": "mm",
+   "quote": "56±0.5",
+   "page": 1
+  },
+  {
+   "entity": "17HS15-1684D-EG10-AR4",
+   "page_type": "Motor",
+   "name": "output_shaft_diameter",
+   "number": 10.0,
+   "unit": "mm",
+   "quote": "Ø10",
+   "page": 1
+  },
+  {
+   "entity": "17HS15-1684D-EG10-AR4",
+   "page_type": "Motor",
+   "name": "boss_diameter",
+   "number": 24.0,
+   "unit": "mm",
+   "quote": "24",
+   "page": 1
+  },
+  {
+   "entity": "17HS15-1684D-EG10-AR4",
+   "page_type": "Motor",
+   "name": "pilot_diameter",
+   "number": 35.0,
+   "unit": "mm",
+   "quote": "Ø35",
+   "page": 1
+  },
+  {
+   "entity": "17HS15-1684D-EG10-AR4",
+   "page_type": "Motor",
+   "name": "pilot_length",
+   "number": 9.2,
+   "unit": "mm",
+   "quote": "9.2",
+   "page": 1
+  },
+  {
+   "entity": "17HS15-1684D-EG10-AR4",
+   "page_type": "Motor",
+   "name": "mounting_hole_count",
+   "number": 4.0,
+   "unit": "1",
+   "quote": "4-M4 8",
+   "page": 1
+  },
+  {
+   "entity": "17HS15-1684D-EG10-AR4",
+   "page_type": "Motor",
+   "name": "mounting_hole_depth",
+   "number": 8.0,
+   "unit": "mm",
+   "quote": "4-M4 8",
+   "page": 1
+  }
+ ],
+ "from_cells": []
+}

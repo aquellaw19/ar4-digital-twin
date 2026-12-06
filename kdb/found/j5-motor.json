@@ -1,0 +1,32 @@
+{
+ "from_text": [
+  {
+   "entity": "17LS19-1684E-200G-AR4",
+   "page_type": "Motor",
+   "name": "holding_torque",
+   "number": 0.44,
+   "unit": "N m",
+   "quote": "0.44[3.89]",
+   "page": 1
+  },
+  {
+   "entity": "17LS19-1684E-200G-AR4",
+   "page_type": "Motor",
+   "name": "amps_per_phase",
+   "number": 1.68,
+   "unit": "A",
+   "quote": "1.68",
+   "page": 1
+  },
+  {
+   "entity": "17LS19-1684E-200G-AR4",
+   "page_type": "Motor",
+   "name": "lead",
+   "number": 8.0,
+   "unit": "mm",
+   "quote": "8",
+   "page": 1
+  }
+ ],
+ "from_cells": []
+}

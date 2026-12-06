@@ -1,0 +1,266 @@
+{
+ "from_text": [
+  {
+   "entity": "11HS12-0704D-EGS16-AR4",
+   "page_type": "Motor",
+   "name": "current_per_phase",
+   "number": 0.7,
+   "unit": "A",
+   "quote": "0.70",
+   "page": 1
+  },
+  {
+   "entity": "11HS12-0704D-EGS16-AR4",
+   "page_type": "Motor",
+   "name": "holding_torque",
+   "number": 0.14,
+   "unit": "N m",
+   "quote": "0.14",
+   "page": 1
+  },
+  {
+   "entity": "11HS12-0704D-EGS16-AR4",
+   "page_type": "Motor",
+   "name": "step_angle",
+   "number": 1.8,
+   "unit": "deg",
+   "quote": "1.80",
+   "page": 1
+  },
+  {
+   "entity": "EGS16 gearbox",
+   "page_type": "Gearbox",
+   "name": "ratio",
+   "number": 16.0,
+   "unit": "1",
+   "quote": "16",
+   "page": 1
+  },
+  {
+   "entity": "EGS16 gearbox",
+   "page_type": "Gearbox",
+   "name": "efficiency",
+   "number": 0.94,
+   "unit": "1",
+   "quote": "94%",
+   "page": 1
+  },
+  {
+   "entity": "EGS16 gearbox",
+   "page_type": "Gearbox",
+   "name": "max_permissible_torque",
+   "number": 4.0,
+   "unit": "N m",
+   "quote": "4.00",
+   "page": 1
+  },
+  {
+   "entity": "EGS16 gearbox",
+   "page_type": "Gearbox",
+   "name": "moment_permissible_torque",
+   "number": 8.0,
+   "unit": "N m",
+   "quote": "8.00",
+   "page": 1
+  },
+  {
+   "entity": "11HS12-0704D-EGS16-AR4",
+   "page_type": "Motor",
+   "name": "speed_at_24v",
+   "number": 300.0,
+   "unit": "rpm",
+   "quote": "24V/300RPM",
+   "page": 1
+  },
+  {
+   "entity": "11HS12-0704D-EGS16-AR4",
+   "page_type": "Motor",
+   "name": "voltage",
+   "number": 24.0,
+   "unit": "V",
+   "quote": "24V/300RPM",
+   "page": 1
+  },
+  {
+   "entity": "11HS12-0704D-EGS16-AR4",
+   "page_type": "Motor",
+   "name": "encoder_ppr",
+   "number": 1000.0,
+   "unit": "1",
+   "quote": "ENCODER CONNECTION:1000PPR(4000CPR)",
+   "page": 1
+  },
+  {
+   "entity": "11HS12-0704D-EGS16-AR4",
+   "page_type": "Motor",
+   "name": "encoder_cpr",
+   "number": 4000.0,
+   "unit": "1",
+   "quote": "ENCODER CONNECTION:1000PPR(4000CPR)",
+   "page": 1
+  },
+  {
+   "entity": "11HS12-0704D-EGS16-AR4",
+   "page_type": "Motor",
+   "name": "dimension_20",
+   "number": 20.0,
+   "unit": "mm",
+   "quote": "20±0.5",
+   "page": 1
+  },
+  {
+   "entity": "11HS12-0704D-EGS16-AR4",
+   "page_type": "Motor",
+   "name": "dimension_41_5",
+   "number": 41.5,
+   "unit": "mm",
+   "quote": "41.5±0.5",
+   "page": 1
+  },
+  {
+   "entity": "11HS12-0704D-EGS16-AR4",
+   "page_type": "Motor",
+   "name": "body_size",
+   "number": 28.0,
+   "unit": "mm",
+   "quote": "28",
+   "page": 1
+  },
+  {
+   "entity": "11HS12-0704D-EGS16-AR4",
+   "page_type": "Motor",
+   "name": "dimension_16_2",
+   "number": 16.2,
+   "unit": "mm",
+   "quote": "16.2",
+   "page": 1
+  },
+  {
+   "entity": "11HS12-0704D-EGS16-AR4",
+   "page_type": "Motor",
+   "name": "dimension_15",
+   "number": 15.0,
+   "unit": "mm",
+   "quote": "15",
+   "page": 1
+  },
+  {
+   "entity": "11HS12-0704D-EGS16-AR4",
+   "page_type": "Motor",
+   "name": "dimension_1_5",
+   "number": 1.5,
+   "unit": "mm",
+   "quote": "1.5",
+   "page": 1
+  },
+  {
+   "entity": "11HS12-0704D-EGS16-AR4",
+   "page_type": "Motor",
+   "name": "diameter_7",
+   "number": 7.0,
+   "unit": "mm",
+   "quote": "7Ø",
+   "page": 1
+  },
+  {
+   "entity": "11HS12-0704D-EGS16-AR4",
+   "page_type": "Motor",
+   "name": "shaft_diameter",
+   "number": 6.0,
+   "unit": "mm",
+   "quote": "Ø6-0.015",
+   "page": 1
+  },
+  {
+   "entity": "EGS16 gearbox",
+   "page_type": "Gearbox",
+   "name": "diameter_22",
+   "number": 22.0,
+   "unit": "mm",
+   "quote": "Ø22±0.1",
+   "page": 1
+  },
+  {
+   "entity": "EGS16 gearbox",
+   "page_type": "Gearbox",
+   "name": "dimension_5_5",
+   "number": 5.5,
+   "unit": "mm",
+   "quote": "5.5-0.1",
+   "page": 1
+  },
+  {
+   "entity": "EGS16 gearbox",
+   "page_type": "Gearbox",
+   "name": "length_51",
+   "number": 51.0,
+   "unit": "mm",
+   "quote": "51",
+   "page": 1
+  },
+  {
+   "entity": "EGS16 gearbox",
+   "page_type": "Gearbox",
+   "name": "hole_diameter_2_8",
+   "number": 2.8,
+   "unit": "mm",
+   "quote": "4-Ø2.8",
+   "page": 1
+  },
+  {
+   "entity": "EGS16 gearbox",
+   "page_type": "Gearbox",
+   "name": "hole_count",
+   "number": 4.0,
+   "unit": "1",
+   "quote": "4-Ø2.8",
+   "page": 1
+  },
+  {
+   "entity": "EGS16 gearbox",
+   "page_type": "Gearbox",
+   "name": "thread_size",
+   "number": 3.0,
+   "unit": "mm",
+   "quote": "4-M3",
+   "page": 1
+  },
+  {
+   "entity": "EGS16 gearbox",
+   "page_type": "Gearbox",
+   "name": "thread_count",
+   "number": 4.0,
+   "unit": "1",
+   "quote": "4-M3",
+   "page": 1
+  },
+  {
+   "entity": "EGS16 gearbox",
+   "page_type": "Gearbox",
+   "name": "thread_depth",
+   "number": 5.0,
+   "unit": "mm",
+   "quote": "5",
+   "page": 1
+  },
+  {
+   "entity": "EGS16 gearbox",
+   "page_type": "Gearbox",
+   "name": "max_length",
+   "number": 51.0,
+   "unit": "mm",
+   "quote": "51MAX",
+   "page": 1
+  },
+  {
+   "entity": "EGS16 gearbox",
+   "page_type": "Gearbox",
+   "name": "dimension_6_5",
+   "number": 6.5,
+   "unit": "mm",
+   "quote": "(6.5)",
+   "page": 1
+  }
+ ],
+ "from_cells": []
+}

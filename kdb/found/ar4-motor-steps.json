@@ -1,0 +1,355 @@
+{
+ "from_text": [],
+ "from_cells": [
+  {
+   "entity": "J1",
+   "page_type": "Gearbox",
+   "name": "motor_gear_box_ratio",
+   "number": 10.0,
+   "unit": "1",
+   "value": "10",
+   "cell": "B2",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J1",
+   "page_type": "Gearbox",
+   "name": "pulley_ratio",
+   "number": 4.0,
+   "unit": "1",
+   "value": "4",
+   "cell": "C2",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J1",
+   "page_type": "Gearbox",
+   "name": "total_reduction",
+   "number": 40.0,
+   "unit": "1",
+   "value": "40",
+   "cell": "D2",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J1",
+   "page_type": "Motor",
+   "name": "steps_per_motor_revolution",
+   "number": 800.0,
+   "unit": "1",
+   "value": "800",
+   "cell": "E2",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J1",
+   "page_type": "Joint",
+   "name": "steps_per_degree",
+   "number": 88.88888888888889,
+   "unit": "1",
+   "value": "88.88888888888889",
+   "cell": "F2",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J2",
+   "page_type": "Gearbox",
+   "name": "motor_gear_box_ratio",
+   "number": 50.0,
+   "unit": "1",
+   "value": "50",
+   "cell": "B5",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J2",
+   "page_type": "Gearbox",
+   "name": "total_reduction",
+   "number": 50.0,
+   "unit": "1",
+   "value": "50",
+   "cell": "C5",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J2",
+   "page_type": "Motor",
+   "name": "steps_per_motor_revolution",
+   "number": 800.0,
+   "unit": "1",
+   "value": "800",
+   "cell": "D5",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J2",
+   "page_type": "Joint",
+   "name": "steps_per_degree",
+   "number": 111.11111111111111,
+   "unit": "1",
+   "value": "111.11111111111111",
+   "cell": "E5",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J3",
+   "page_type": "Gearbox",
+   "name": "motor_gear_box_ratio",
+   "number": 50.0,
+   "unit": "1",
+   "value": "50",
+   "cell": "B8",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J3",
+   "page_type": "Gearbox",
+   "name": "total_reduction",
+   "number": 50.0,
+   "unit": "1",
+   "value": "50",
+   "cell": "C8",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J3",
+   "page_type": "Motor",
+   "name": "steps_per_motor_revolution",
+   "number": 800.0,
+   "unit": "1",
+   "value": "800",
+   "cell": "D8",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J3",
+   "page_type": "Joint",
+   "name": "steps_per_degree",
+   "number": 111.11111111111111,
+   "unit": "1",
+   "value": "111.11111111111111",
+   "cell": "E8",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J4",
+   "page_type": "Gearbox",
+   "name": "motor_gear_box_ratio",
+   "number": 16.0,
+   "unit": "1",
+   "value": "16",
+   "cell": "B11",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J4",
+   "page_type": "Gearbox",
+   "name": "pulley_ratio",
+   "number": 2.8,
+   "unit": "1",
+   "value": "2.8",
+   "cell": "C11",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J4",
+   "page_type": "Gearbox",
+   "name": "total_reduction",
+   "number": 44.8,
+   "unit": "1",
+   "value": "44.8",
+   "cell": "D11",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J4",
+   "page_type": "Motor",
+   "name": "steps_per_motor_revolution",
+   "number": 800.0,
+   "unit": "1",
+   "value": "800",
+   "cell": "E11",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J4",
+   "page_type": "Joint",
+   "name": "steps_per_degree",
+   "number": 99.55555555555556,
+   "unit": "1",
+   "value": "99.55555555555556",
+   "cell": "F11",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J5",
+   "page_type": "Joint",
+   "name": "screw_lead",
+   "number": 8.0,
+   "unit": "mm",
+   "value": "8",
+   "cell": "B14",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J5",
+   "page_type": "Joint",
+   "name": "pulley_radius",
+   "number": 11.9,
+   "unit": "mm",
+   "value": "11.9",
+   "cell": "C14",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J5",
+   "page_type": "Joint",
+   "name": "belt_width",
+   "number": 2.5,
+   "unit": "mm",
+   "value": "2.5",
+   "cell": "D14",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J5",
+   "page_type": "Joint",
+   "name": "total_drive_radius",
+   "number": 12.525,
+   "unit": "mm",
+   "value": "12.525",
+   "cell": "E14",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J5",
+   "page_type": "Joint",
+   "name": "drive_circumference",
+   "number": 78.69689597242424,
+   "unit": "mm",
+   "value": "78.69689597242424",
+   "cell": "F14",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J5",
+   "page_type": "Joint",
+   "name": "circumference_per_degree",
+   "number": 0.21860248881228955,
+   "unit": "mm",
+   "value": "0.21860248881228955",
+   "cell": "G14",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J5",
+   "page_type": "Joint",
+   "name": "drive_degrees_per_motor_revolution",
+   "number": 0.027325311101536194,
+   "unit": "deg",
+   "value": "0.027325311101536194",
+   "cell": "H14",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J5",
+   "page_type": "Gearbox",
+   "name": "total_reduction",
+   "number": 9.83711199655303,
+   "unit": "1",
+   "value": "9.83711199655303",
+   "cell": "I14",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J5",
+   "page_type": "Motor",
+   "name": "steps_per_motor_revolution",
+   "number": 1600.0,
+   "unit": "1",
+   "value": "1600",
+   "cell": "J14",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J5",
+   "page_type": "Joint",
+   "name": "steps_per_degree",
+   "number": 43.72049776245792,
+   "unit": "1",
+   "value": "43.72049776245792",
+   "cell": "K14",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J6",
+   "page_type": "Gearbox",
+   "name": "motor_gear_box_ratio",
+   "number": 20.0,
+   "unit": "1",
+   "value": "20",
+   "cell": "B17",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J6",
+   "page_type": "Gearbox",
+   "name": "total_reduction",
+   "number": 20.0,
+   "unit": "1",
+   "value": "20",
+   "cell": "C17",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J6",
+   "page_type": "Motor",
+   "name": "steps_per_motor_revolution",
+   "number": 800.0,
+   "unit": "1",
+   "value": "800",
+   "cell": "D17",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J6",
+   "page_type": "Joint",
+   "name": "steps_per_degree",
+   "number": 44.44444444444444,
+   "unit": "1",
+   "value": "44.44444444444444",
+   "cell": "E17",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J7",
+   "page_type": "Joint",
+   "name": "screw_lead",
+   "number": 4.0,
+   "unit": "mm",
+   "value": "4",
+   "cell": "B20",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J7",
+   "page_type": "Motor",
+   "name": "steps_per_motor_revolution",
+   "number": 400.0,
+   "unit": "1",
+   "value": "400",
+   "cell": "C20",
+   "sheet": "Sheet1"
+  },
+  {
+   "entity": "J7",
+   "page_type": "Joint",
+   "name": "steps_per_mm",
+   "number": 100.0,
+   "unit": "1",
+   "value": "100",
+   "cell": "D20",
+   "sheet": "Sheet1"
+  }
+ ]
+}

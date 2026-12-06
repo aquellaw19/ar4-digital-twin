@@ -1,0 +1,50 @@
+{
+ "from_text": [
+  {
+   "entity": "S15-1684D-EGS0",
+   "page_type": "Motor",
+   "name": "gear_ratio",
+   "number": 50.0,
+   "unit": "1",
+   "quote": "50",
+   "page": 1
+  },
+  {
+   "entity": "S15-1684D-EGS0",
+   "page_type": "Motor",
+   "name": "max_permissible_torque",
+   "number": 10.0,
+   "unit": "N m",
+   "quote": "10.00",
+   "page": 1
+  },
+  {
+   "entity": "S15-1684D-EGS0",
+   "page_type": "Motor",
+   "name": "holding_torque",
+   "number": 0.39,
+   "unit": "N m",
+   "quote": "0.39[3.45]",
+   "page": 1
+  },
+  {
+   "entity": "S15-1684D-EGS0",
+   "page_type": "Motor",
+   "name": "gear_efficiency",
+   "number": 94.0,
+   "unit": "1",
+   "quote": "94.00%",
+   "page": 1
+  },
+  {
+   "entity": "S15-1684D-EGS0",
+   "page_type": "Motor",
+   "name": "amps_per_phase",
+   "number": 1.68,
+   "unit": "A",
+   "quote": "1.68",
+   "page": 1
+  }
+ ],
+ "from_cells": []
+}

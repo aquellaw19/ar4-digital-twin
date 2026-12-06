@@ -1,0 +1,7 @@
+joint,value,unit,file,commit,line,key
+J1,60.0,deg/s,annin_ar4_firmware/AR4_teensy/AR4_teensy.ino,cd7868a0571fc2e2b8575214ec5058974b24049c,152,JOINT_MAX_SPEED[0]
+J2,60.0,deg/s,annin_ar4_firmware/AR4_teensy/AR4_teensy.ino,cd7868a0571fc2e2b8575214ec5058974b24049c,152,JOINT_MAX_SPEED[1]
+J3,60.0,deg/s,annin_ar4_firmware/AR4_teensy/AR4_teensy.ino,cd7868a0571fc2e2b8575214ec5058974b24049c,152,JOINT_MAX_SPEED[2]
+J4,60.0,deg/s,annin_ar4_firmware/AR4_teensy/AR4_teensy.ino,cd7868a0571fc2e2b8575214ec5058974b24049c,152,JOINT_MAX_SPEED[3]
+J5,60.0,deg/s,annin_ar4_firmware/AR4_teensy/AR4_teensy.ino,cd7868a0571fc2e2b8575214ec5058974b24049c,152,JOINT_MAX_SPEED[4]
+J6,60.0,deg/s,annin_ar4_firmware/AR4_teensy/AR4_teensy.ino,cd7868a0571fc2e2b8575214ec5058974b24049c,152,JOINT_MAX_SPEED[5]

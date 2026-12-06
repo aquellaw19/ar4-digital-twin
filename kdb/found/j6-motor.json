@@ -1,0 +1,140 @@
+{
+ "from_text": [
+  {
+   "entity": "Motor",
+   "page_type": "Motor",
+   "name": "current_per_phase",
+   "number": 1.0,
+   "unit": "A",
+   "quote": "1.00",
+   "page": 1
+  },
+  {
+   "entity": "Motor",
+   "page_type": "Motor",
+   "name": "holding_torque",
+   "number": 0.125,
+   "unit": "N m",
+   "quote": "0.125[1.11]",
+   "page": 1
+  },
+  {
+   "entity": "Motor",
+   "page_type": "Motor",
+   "name": "step_angle",
+   "number": 1.8,
+   "unit": "deg",
+   "quote": "1.80",
+   "page": 1
+  },
+  {
+   "entity": "Motor",
+   "page_type": "Motor",
+   "name": "max_speed",
+   "number": 300.0,
+   "unit": "rpm",
+   "quote": "3.TMBF 6000h OR MORE @ 24V/300RPM",
+   "page": 1
+  },
+  {
+   "entity": "Motor",
+   "page_type": "Motor",
+   "name": "dynamic_axial_load",
+   "number": 100.0,
+   "unit": "N",
+   "quote": "1.DYNAMIC AXIAL LOAD: 100N MAX",
+   "page": 1
+  },
+  {
+   "entity": "Motor",
+   "page_type": "Motor",
+   "name": "dynamic_radial_load",
+   "number": 270.0,
+   "unit": "N",
+   "quote": "2.DYNAMIC RADIAL LOAD :270N MAX",
+   "page": 1
+  },
+  {
+   "entity": "Motor",
+   "page_type": "Motor",
+   "name": "body_length_max",
+   "number": 28.0,
+   "unit": "mm",
+   "quote": "28MAX",
+   "page": 1
+  },
+  {
+   "entity": "Gearbox",
+   "page_type": "Gearbox",
+   "name": "gear_ratio",
+   "number": 20.0,
+   "unit": "1",
+   "quote": "20",
+   "page": 1
+  },
+  {
+   "entity": "Gearbox",
+   "page_type": "Gearbox",
+   "name": "gear_efficiency",
+   "number": 94.0,
+   "unit": "1",
+   "quote": "94%",
+   "page": 1
+  },
+  {
+   "entity": "Gearbox",
+   "page_type": "Gearbox",
+   "name": "backlash_arcmin",
+   "number": 20.0,
+   "unit": "1",
+   "quote": "≤20",
+   "page": 1
+  },
+  {
+   "entity": "Gearbox",
+   "page_type": "Gearbox",
+   "name": "max_permissible_torque",
+   "number": 2.3,
+   "unit": "N m",
+   "quote": "2 3",
+   "page": 1
+  },
+  {
+   "entity": "Gearbox",
+   "page_type": "Gearbox",
+   "name": "moment_permissible_torque",
+   "number": 4.0,
+   "unit": "N m",
+   "quote": "4",
+   "page": 1
+  },
+  {
+   "entity": "Gearbox",
+   "page_type": "Gearbox",
+   "name": "length_max",
+   "number": 35.2,
+   "unit": "mm",
+   "quote": "35.2MAX",
+   "page": 1
+  },
+  {
+   "entity": "Gearbox",
+   "page_type": "Gearbox",
+   "name": "output_shaft_length",
+   "number": 20.0,
+   "unit": "mm",
+   "quote": "20±0.5",
+   "page": 1
+  },
+  {
+   "entity": "Gearbox",
+   "page_type": "Gearbox",
+   "name": "pilot_diameter",
+   "number": 30.0,
+   "unit": "mm",
+   "quote": "Ø30±0.1",
+   "page": 1
+  }
+ ],
+ "from_cells": []
+}
