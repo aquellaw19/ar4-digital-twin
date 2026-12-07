@@ -1,0 +1,5 @@
+(define (problem put-the-cube-in-the-box)
+  (:domain pick-place)
+  (:objects cube - item box - box)
+  (:init (on cube) (gripper-empty))
+  (:goal (in cube box)))
