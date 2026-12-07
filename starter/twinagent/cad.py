@@ -68,9 +68,16 @@ GUIDANCE_TOPICS = ("document", "measurement")  # the server's tactics worth read
 INSTRUCTIONS = (
     "You model one link of the AR4 robot arm in FreeCAD through its tools. Read the link's page with "
     "read_page() and use no numbers but its quantities. Before you build, work out from the quantities the part's "
-    "volume, its bounding box size and its number of through holes. Save the document and export an STL mesh under "
-    "/work/.home/out/, the only place FreeCAD may write, and return their paths with what you expect. The mesh is "
-    "measured, and you are sent back if it does not match."
+    "volume, its bounding box size and its number of through holes. "
+    "Make the part parametric, because the checker requires it. In the document, add a Spreadsheet object whose Label "
+    "is exactly 'kDB'. For each quantity of the page that sets a dimension, use one row r: cell A_r holds the reference "
+    "'/links/<stem>.md#<quantity>' (for example '/links/link-1.md#size'), cell B_r holds the plain number in millimetres "
+    "with an alias named after the quantity (for example setAlias('B1', 'size')), and cell C_r holds the text 'mm'. "
+    "The page gives values in SI units, so convert metres to millimetres. Then bind every dimension of the part (each "
+    "Part::Box Length, Width and Height, each sketch dimension, each pad length) to the alias with setExpression, "
+    "such as kDB.size. Never leave a dimension as a bare number. Recompute and check the volume. Save the document "
+    "and export an STL mesh under /work/.home/out/, the only place FreeCAD may write, and return their paths with "
+    "what you expect. The mesh is measured, and you are sent back if it does not match."
 )  # yours to improve
 
 

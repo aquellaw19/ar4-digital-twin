@@ -1,5 +1,6 @@
 # AR4 kDB
 
+- [evaluations/pick+place.md](evaluations/pick+place.md)
 - [gearboxes/j1.md](gearboxes/j1.md)
 - [gearboxes/j2.md](gearboxes/j2.md)
 - [gearboxes/j3.md](gearboxes/j3.md)
